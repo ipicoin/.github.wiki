@@ -1,4 +1,4 @@
-### Community-driven coding of opSor society
+### Community-driven coding of [[opSor]] society
 
 
 
