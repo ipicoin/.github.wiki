@@ -1,4 +1,4 @@
-### Welcome to the IPI's github wiki!
-> test of automations around wiki on github
+### Welcome to general wiki knowledge resources of IPI's opSor side of the force...
+> 
 
 here we share FAQ and basics about open source community guidelines 
