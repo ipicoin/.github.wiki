@@ -13,6 +13,10 @@
 
 - [[contact form for corpocratic entities]]
 
+> our presence in socialmedia
+
+- [[IPI's official socialmedias]]
+
 > into topics of devs
 
 - [[Getting Started]]
