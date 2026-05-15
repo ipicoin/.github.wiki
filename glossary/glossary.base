@@ -1,8 +1,16 @@
+formulas:
+  Untitled: '"[[" + file() + "]]"'
 properties:
   file.ctime:
     displayName: created
   file.tags:
     displayName: categories
+  file.name:
+    displayName: keyword
+  file.mtime:
+    displayName: lastModified
+  formula.Untitled:
+    displayName: wikilink
 views:
   - type: table
     name: Table
@@ -13,10 +21,9 @@ views:
     order:
       - file.name
       - file.tags
-      - file.ctime
-    sort:
-      - property: file.name
-        direction: ASC
+      - file.mtime
+      - formula.Untitled
+    sort: []
     summaries:
       file.name: Empty
   - type: cards
@@ -28,3 +35,4 @@ views:
     order:
       - file.name
       - file.tags
+      - file.links
