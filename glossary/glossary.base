@@ -17,6 +17,8 @@ views:
     sort:
       - property: file.name
         direction: ASC
+    summaries:
+      file.name: Empty
   - type: cards
     name: View
     filters:
