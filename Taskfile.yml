@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+
+version: '3'
+
+vars:
+  HOMEPAGE_URL: https://ipi.io/
+
+tasks:
+  dev:
+    desc: run it in dev mode
+    cmds:
+      - codium .
+      - obsidian .
+    silent: false
+  default:
+    desc: run it
+    cmds:
+      - obsidian .
+    silent: true
