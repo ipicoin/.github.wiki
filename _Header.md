@@ -1,0 +1,1 @@
+# General wiki of opSor stuff in IPI project
