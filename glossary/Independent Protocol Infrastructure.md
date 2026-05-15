@@ -12,3 +12,15 @@ __Independent Protocol Infrastructure__ is blockchain project is a next-generati
 ### [[PoN-con]] - "[[Proof of Network]]" [[consensus]]
 This is a variant of [[Pure Proof of Stake]] ([[PPoS]]), using [[VRF]] ([[Verifiable Random Function]]) functions to fairly and unpredictably elect block leaders and validation committees. This mechanism ensures fast finalization and high censorship resistance.
 
+
+
+
+
+
+
+
+
+
+
+---
+#ipi

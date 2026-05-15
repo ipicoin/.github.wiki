@@ -1,1 +1,18 @@
 [[Verifiable Random Function]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+#ipi

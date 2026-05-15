@@ -21,3 +21,15 @@ Besides common speech purposes it also carries some symbolic values linked under
 - **I**nnovative **P**ayment **I**nstrument
 - **I**nternational **P**ayment **I**nfrastructure
 - **I**ntelligent **P**ayment **I**nterface
+
+
+
+
+
+
+
+
+
+
+---
+#ipi
