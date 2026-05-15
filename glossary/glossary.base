@@ -1,11 +1,16 @@
 formulas:
   Untitled: file.asLink(file.basename)
   Untitled 2: ""
+  categories: |-
+    
+    file.tags.map(
+      "["+value+"](https://github.com/search?q=repo%3Aipicoin%2F.github+%23" + value.slice(1) + "&type=wikis)"
+    ).join(" ")
 properties:
   file.ctime:
     displayName: created
   file.tags:
-    displayName: categories
+    displayName: hashtags
   file.name:
     displayName: keyword
   file.mtime:
@@ -21,7 +26,7 @@ views:
         - file.ext == "md"
     order:
       - formula.Untitled
-      - file.tags
+      - formula.categories
       - file.mtime
     sort: []
     summaries:
