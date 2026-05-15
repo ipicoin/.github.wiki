@@ -1,2 +1,5 @@
 workspace.json
 workspaces.json
+plugins/*/*
+!plugins/*/manifest.json
+# !plugins/*/data.json
