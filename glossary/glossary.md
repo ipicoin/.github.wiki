@@ -1,3 +1,8 @@
+> A glossary, also known as a vocabulary or clavis, is an alphabetical list of terms in a particular domain of knowledge with the definitions for those terms. _(source: Wikipedia - https://en.wikipedia.org/wiki/Glossary)_
+![[glossary.base]]
+
+---
+
 - [[Blockchain]]
 - [[consensus]]
 - [[Cosmos Stack]]

@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"22339963154296fa","x":-280,"y":-1480,"width":1200,"height":1040,"type":"group","label":"GITHUB_WIKI_LAYOUT"},
+		{"id":"c2599ec83b625e61","type":"file","file":"Home.md","x":-220,"y":-1220,"width":620,"height":520},
+		{"id":"2137af7623ac1183","type":"file","file":"_Header.md","x":-220,"y":-1400,"width":620,"height":142},
+		{"id":"fbe2d5304021654a","type":"file","file":"_Footer.md","x":-220,"y":-660,"width":620,"height":100},
+		{"id":"24628f0d61f04a4a","type":"file","file":"_Sidebar.md","x":440,"y":-1400,"width":414,"height":840}
+	],
+	"edges":[]
+}

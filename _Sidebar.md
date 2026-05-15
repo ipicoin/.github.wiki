@@ -4,7 +4,7 @@
 - some more [[about]] the project
 - [[papers about IPI]]
 - views on visual [[conceptualogy]]
-- need map? [[README]]
+- need map? here is [[map]] of that all
 - [[glossary]] of keywords with explanations
 - [[information compedium]]
 - [[referral list of mentioned sources]]

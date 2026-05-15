@@ -1,0 +1,7 @@
+filters:
+  or:
+    - and:
+        - file.folder == "__glossary"
+views:
+  - type: table
+    name: Table
