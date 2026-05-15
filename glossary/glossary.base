@@ -1,5 +1,6 @@
 formulas:
-  Untitled: '"[[" + file() + "]]"'
+  Untitled: file.asLink(file.basename)
+  Untitled 2: ""
 properties:
   file.ctime:
     displayName: created
@@ -10,7 +11,7 @@ properties:
   file.mtime:
     displayName: lastModified
   formula.Untitled:
-    displayName: wikilink
+    displayName: keyword
 views:
   - type: table
     name: Table
@@ -19,10 +20,9 @@ views:
         - file.folder == "glossary"
         - file.ext == "md"
     order:
-      - file.name
+      - formula.Untitled
       - file.tags
       - file.mtime
-      - formula.Untitled
     sort: []
     summaries:
       file.name: Empty
