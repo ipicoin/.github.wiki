@@ -1,6 +1,15 @@
 formulas:
-  Untitled: '"[[" + file.basename + "]]"'
-  Untitled 2: ""
+  Untitled: '"**[[" + file.basename + "]]**"'
+  Untitled 2: |-
+    "[" 
+    + 
+    file.mtime.format("YYYY-MM-DD___HH-MM-SS")
+    + 
+    "](https://github.com/search?q=repo%3Aipicoin%2F.github+updated%3A" 
+    + 
+    file.mtime.format("YYYY-MM-DD") 
+    + 
+    "&type=wikis)"
   categories: |-
     
     file.tags.map(
@@ -14,9 +23,11 @@ properties:
   file.name:
     displayName: keyword
   file.mtime:
-    displayName: lastModified
+    displayName: modified time
   formula.Untitled:
     displayName: keyword
+  formula.Untitled 2:
+    displayName: lastModified
 views:
   - type: table
     name: Table
@@ -27,7 +38,7 @@ views:
     order:
       - formula.Untitled
       - formula.categories
-      - file.mtime
+      - formula.Untitled 2
     sort: []
     summaries:
       file.name: Empty
