@@ -1,9 +1,6 @@
 
-> Independent Protocol Infrastructure ![logo of I.P.I.][FAVICON] 2026
+> Independent Protocol Infrastructure ![logo of I.P.I.][___FAVICON_LOGO___] 2026
 
 
 
-
-
-
-[FAVICON]: https://ipi.io/favicon.ico
+[___FAVICON_LOGO___]: https://ipi.io/favicon.ico

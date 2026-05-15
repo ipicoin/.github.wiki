@@ -1,0 +1,1 @@
+![https://ipi.io/favicon.ico](https://ipi.io/favicon.ico)
