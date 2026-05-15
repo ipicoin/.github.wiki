@@ -1,10 +1,8 @@
 properties:
-  file.name:
-    displayName: keyword
   file.ctime:
     displayName: created
   file.tags:
-    displayName: hashtags
+    displayName: categories
 views:
   - type: table
     name: Table
@@ -25,3 +23,6 @@ views:
       and:
         - file.folder == "glossary"
         - file.ext == "md"
+    order:
+      - file.name
+      - file.tags
